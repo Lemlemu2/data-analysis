@@ -1,1 +1,2 @@
-# data-analysis
+# data-analysis  
+data cleaning, data wrangling, regression, visualization,...
